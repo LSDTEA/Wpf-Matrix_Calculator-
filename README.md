@@ -36,10 +36,10 @@ Project structure:
 - View — application interface (XAML).
 - ViewModels — application logic and data presentation.
 
-##Aplication Screenshot
-![Application Screenshot]
-(MainWindow.png)
-![Application Screenshot]
-(ReportWindow.png)
-![Application Screenshot]
-(ChartsWindow.png)
+## Application Screenshots
+### Main Window
+![Main Window](MainWindow.png)
+### Calculation Report
+![Calculation Report](ReportWindow.png)
+### Charts
+![Charts](ChartsWindow.png)
