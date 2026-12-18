@@ -35,3 +35,11 @@ Project structure:
 - Models — data models, matrix generation and file operations.
 - View — application interface (XAML).
 - ViewModels — application logic and data presentation.
+
+##Aplication Screenshot
+![Application Screenshot]
+(MainWindow.png)
+![Application Screenshot]
+(ReportWindow.png)
+![Application Screenshot]
+(ChartsWindow.png)
